@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # novllm
 
 手持ちのSQLite小説データベースから日本語小説コーパスを構築し、LoRAで小説生成モデルを学習・評価するための研究用ツール群です。任意で、ShortGPTのBlock Influence指標を用いたベースモデルのレイヤー剪定（depth pruning）にも対応します。
@@ -163,3 +165,7 @@ python tools/build_summaries.py \
 ## ライセンス
 
 このリポジトリ内のコードと文書は[MIT License](LICENSE)で提供します。ただし、学習データ、入力データベース、ベースモデル、tokenizer、学習済み重み、生成物、その他の第三者素材には、それぞれの権利者が定める別のライセンスや利用条件が適用されます。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
